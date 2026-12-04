@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Bộ nhận diện khởi đầu: chỉ có EMAIL và SDT dạng đơn giản. Nhóm sửa SDT và thêm CCCD, BIEN_SO, STK, THE, HO_TEN, DIA_CHI. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Ghi nguồn của mỗi bộ vào ngay-05/lab-5.md.",
+  "_ghi_chu": "Bộ nhận diện của nhóm (Người C phụ trách). Chỉ tinh chỉnh trên tập dev (du-lieu/chat_dev.csv); không dùng tập kiểm để chỉnh. Nguồn mẫu ghi trong ngay-05/lab-5.md, Chặng 1.",
   "nguong": 0.5,
   "nhan_dien": [
     {
@@ -11,9 +11,71 @@
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
+      "mau": [
+        "(?<![\\d+])(?:\\+84|84|0)[ .-]?[35789]\\d(?:[ .-]?\\d){7}(?!\\d)"
+      ],
+      "diem": 0.75,
+      "ngu_canh": ["số điện thoại", "điện thoại", "sđt", "sdt", "gọi", "liên hệ", "zalo", "hotline cá nhân"],
+      "loai_tru": ["stk", "tài khoản", "ngân hàng", "khiếu nại", "giao dịch"]
+    },
+    {
+      "loai": "CCCD",
+      "mau": [
+        "(?<!\\d)\\d{12}(?!\\d)",
+        "(?<!\\d)\\d{3}([ .])\\d{3}\\1\\d{3}\\1\\d{3}(?!\\d)"
+      ],
+      "diem": 0.45,
+      "ngu_canh": ["căn cước", "cccd", "cmnd", "chứng minh", "định danh", "cmt"],
+      "them_khi_co_ngu_canh": 0.4,
+      "loai_tru": ["khiếu nại", "hồ sơ nội bộ", "stk", "tài khoản", "giao dịch"],
+      "kiem_tra": "ma_tinh_cccd"
+    },
+    {
+      "loai": "BIEN_SO",
+      "mau": [
+        "(?<![\\w-])\\d{2}[A-Z]{1,2}\\d?[ -]?\\d{3}\\.\\d{2}(?!\\w|\\.\\d)",
+        "(?<![\\w-])\\d{2}[A-Z]{1,2}\\d?[ -]\\d{4,5}(?!\\w|\\.\\d)"
+      ],
+      "diem": 0.85,
+      "ngu_canh": ["biển số", "biển kiểm soát", "xe"],
+      "loai_tru": []
+    },
+    {
+      "loai": "STK",
+      "mau": ["(?<!\\d)\\d{9,14}(?!\\d)"],
+      "diem": 0.2,
+      "ngu_canh": ["stk", "số tk", "tài khoản", "ngân hàng", "chuyển khoản", "chuyển tiền"],
+      "them_khi_co_ngu_canh": 0.6,
+      "loai_tru": ["khiếu nại", "giao dịch", "căn cước", "cccd", "mã"],
+      "kiem_tra": ""
+    },
+    {
+      "loai": "THE",
+      "mau": [
+        "(?<!\\d)\\d{4}([ -]?)\\d{4}\\1\\d{4}\\1\\d{4}(?!\\d)",
+        "(?<!\\d)\\d{13,19}(?!\\d)"
+      ],
       "diem": 0.6,
-      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "ngu_canh": ["thẻ", "card", "visa", "mastercard", "napas"],
+      "loai_tru": ["mã giao dịch", "giao dịch"],
+      "kiem_tra": "luhn"
+    },
+    {
+      "loai": "HO_TEN",
+      "mau": [
+        "\\b(?:Nguyễn|Trần|Lê|Phạm|Hoàng|Huỳnh|Phan|Vũ|Võ|Đặng|Bùi|Đỗ|Hồ|Ngô|Dương|Lý|Đinh|Đào|Trương|Lâm|Tô|Cao|Lương|Châu|Trịnh|Mai|Hà(?! Nội))(?: [A-ZĐÁÀẢÃẠÂẤẦẨẪẬĂẮẰẲẴẶÉÈẺẼẸÊẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌÔỐỒỔỖỘƠỚỜỞỠỢÚÙỦŨỤƯỨỪỬỮỰÝỲỶỸỴ][a-zđáàảãạâấầẩẫậăắằẳẵặéèẻẽẹêếềểễệíìỉĩịóòỏõọôốồổỗộơớờởỡợúùủũụưứừửữựýỳỷỹỵ]+){1,3}"
+      ],
+      "diem": 0.55,
+      "ngu_canh": ["tài xế", "khách", "anh", "chị", "chủ tài khoản", "tên trên thẻ", "tên"],
+      "loai_tru": []
+    },
+    {
+      "loai": "DIA_CHI",
+      "mau": [
+        "[Ss]ố \\d+[A-Za-z]?(?:/\\d+)?(?: (?:ngõ|ngách|hẻm|kiệt) \\d+[A-Za-z]?(?:/\\d+)?)*(?: (?:đường|phố))?(?: [A-ZĐÁÀẢÃẠÂẤẦẨẪẬĂẮẰẲẴẶÉÈẺẼẸÊẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌÔỐỒỔỖỘƠỚỜỞỠỢÚÙỦŨỤƯỨỪỬỮỰÝỲỶỸỴ0-9][\\wÀ-ỹ]*)+"
+      ],
+      "diem": 0.9,
+      "ngu_canh": ["đón", "giao hàng", "địa chỉ", "tới"],
       "loai_tru": []
     }
   ]
