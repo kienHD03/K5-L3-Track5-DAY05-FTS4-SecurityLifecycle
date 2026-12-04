@@ -35,11 +35,6 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm: Phụ trách phần B; cùng nhóm duyệt ma trận truy cập, sử dụng Codex hỗ trợ điền ma trận, chạy script trên 10 yêu cầu và ghi kết quả vào Chặng 3 của `ngay-05/lab-5.md`.
 - Điều học được: Tôi hiểu rõ hơn cách xây dựng và đánh giá ma trận truy cập trong thực tế. Qua phần tổng kết giữa các thành viên, tôi hiểu mục tiêu của dự án và mối liên hệ với những nội dung đã học trước đó. Thời gian thực hành khá ngắn; phần thi giữa các nhóm ở cuối buổi rất sôi nổi, nhưng tôi vẫn cần củng cố thêm kiến thức. Để tiếp tục học quản trị dữ liệu, tôi sẽ đọc và phân tích thêm các tình huống thực tế.
 
-### @ten-github
-
-- Việc đã làm:
-- Điều học được:
-
 ### @bngcVu
 
 - Việc đã làm: viết và kiểm trên tập dev các bộ nhận diện SDT, CCCD, BIEN_SO, STK, THE (thêm HO_TEN, DIA_CHI) trong `ngay-05/nhan-dien.json`, đưa F1 dev từ 0.25 lên 1.00 với 0 báo nhầm; chọn toán tử che cho nhà khoa học dữ liệu (chỉ SDT dùng `token`, các loại khác `thay`) và xuất `ket-qua/chat_kiem_da_che.csv`.
