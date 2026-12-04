@@ -32,18 +32,20 @@
 
 | Yêu cầu | Kết quả máy in | Nhóm có đồng ý không | Nếu không, nhóm sửa gì trong ma trận |
 |---|---|---|---|
-| Y01 | … | … | … |
-| Y02 | … | … | … |
-| Y03 | … | … | … |
-| Y04 | … | … | … |
-| Y05 | … | … | … |
-| Y06 | … | … | … |
-| Y07 | … | … | … |
-| Y08 | … | … | … |
-| Y09 | … | … | … |
-| Y10 | … | … | … |
+| Y01 | CẤP | Phù hợp với ma trận đã duyệt: hai trường ở dạng DAY_DU khi có ticket và trong ca. | Không sửa. |
+| Y02 | TỪ CHỐI | Phù hợp với ma trận: mục đích gọi lại không được liệt kê cho lớp HAN_CHE. | Không sửa. |
+| Y03 | CẤP MỘT PHẦN | Phù hợp với ma trận: từ chối tọa độ, chỉ cho giá cước dạng TONG_HOP. Cần kiểm tra dữ liệu tổng hợp có đủ huấn luyện mô hình không. | Không sửa. |
+| Y04 | CẤP | Phù hợp với ma trận: cả số điện thoại và lịch sử chuyến được cấp dạng TOKEN. Cần kiểm tra token có thể nối đúng giữa hai nguồn. | Không sửa. |
+| Y05 | CẤP MỘT PHẦN | Phù hợp với ma trận: không cấp email, chỉ cấp cờ đồng ý ở dạng TONG_HOP. Cần xác nhận cách gửi khuyến mãi có hoạt động với quyền này không. | Không sửa. |
+| Y06 | TỪ CHỐI | Phù hợp với ma trận: marketing không được cấp dữ liệu HAN_CHE. | Không sửa. |
+| Y07 | CẤP | Phù hợp với ma trận: hai trường được cấp ở dạng CHE, có ticket và trong ca. Cần xác nhận dạng che có đủ để duyệt hồ sơ không. | Không sửa. |
+| Y08 | TỪ CHỐI | Phù hợp với ma trận: thiếu ticket và yêu cầu ngoài ca. | Không sửa. |
+| Y09 | TỪ CHỐI | Phù hợp với ma trận: yêu cầu ngoài ca. Cần xác nhận quy trình xử lý khiếu nại ngoài ca. | Không sửa. |
+| Y10 | CẤP | Phù hợp với ma trận: doanh thu theo kênh được cấp ở dạng TONG_HOP. | Không sửa. |
 
-- Một chỗ cần tách nhiệm vụ (segregation of duties) trong CaseCo: …
+- Một chỗ cần tách nhiệm vụ (segregation of duties) trong CaseCo: tách người đề nghị quyền truy cập dữ liệu Hạn chế khỏi người duyệt quyền; người thực hiện cấp quyền kỹ thuật thực hiện theo quyết định đã duyệt và ghi nhận thay đổi. Chức danh cụ thể cần được nhóm đối chiếu với RACI và thống nhất.
+
+Các nhận xét trên đối chiếu với ma trận nhóm đã duyệt; công cụ chỉ mô phỏng áp dụng quy tắc, không xác minh dữ liệu đã được che hoặc token hóa trong một hệ thống thực tế. Nhóm cần xác nhận các câu hỏi về tính đủ dùng được nêu ở Y03, Y04, Y05, Y07 và Y09.
 
 ## Chặng 4 · Lịch lưu giữ
 
