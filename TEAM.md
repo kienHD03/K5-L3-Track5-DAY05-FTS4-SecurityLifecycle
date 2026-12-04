@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 05
 
 - **Tên nhóm**: FTS4
-- **Lớp**: (nhóm tự điền)
-- **Nhóm chấm chéo Checkpoint 1 của chúng tôi**: (nhóm tự điền theo phân công của giảng viên)
+- **Lớp**: Cohort 5 - L34 - Track 5
+- **Nhóm chấm chéo Checkpoint 1 của chúng tôi**: 
 
 ## Thành viên
 
@@ -29,6 +29,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @kienHD03
+
+- Việc đã làm: phụ trách phần A (phân loại 20 trường dữ liệu của CaseCo) và vai Người đọc trong Lab 5; điền đủ 20 dòng trong `ngay-05/phan-loai-truong.csv` (4 lớp nội bộ, loại dữ liệu cá nhân theo Điều 3 và khoản 1 Điều 4 Nghị định 356/2025/NĐ-CP, căn cứ và chức danh owner nghiệp vụ đối chiếu từ RACI Ngày 2, catalog Ngày 3 và `owners.md` Ngày 4), kiểm tra qua `labkit` và `scripts/kiem_truy_cap.py`, rồi bàn giao kèm các câu hỏi pháp lý chờ Pháp chế xác nhận cho B và D.
+- Điều học được: phân loại pháp lý chỉ là mức sàn — trường thuộc dữ liệu cá nhân cơ bản như `tai_xe.so_cccd` (khoản 7 Điều 3) vẫn cần nâng lên lớp `HAN_CHE` vì rủi ro giả mạo lớn, còn `tai_xe.anh_khuon_mat` dùng đối chiếu đăng nhập là dữ liệu sinh trắc học nhạy cảm (điểm đ khoản 1 Điều 4) chứ không phải ảnh cá nhân thông thường; đồng thời cần giữ thống nhất chức danh owner xuyên suốt các ngày và ghi rõ câu hỏi gửi Pháp chế với các trường biên (như lịch sử chuyến, token thẻ, 4 số cuối thẻ) thay vì tự suy đoán căn cứ.
 
 ### @LETHESHIYING
 
