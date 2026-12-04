@@ -30,6 +30,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
+### @LETHESHIYING
+
+- Việc đã làm: Phụ trách phần B; cùng nhóm duyệt ma trận truy cập, sử dụng Codex hỗ trợ điền ma trận, chạy script trên 10 yêu cầu và ghi kết quả vào Chặng 3 của `ngay-05/lab-5.md`.
+- Điều học được: Tôi hiểu rõ hơn cách xây dựng và đánh giá ma trận truy cập trong thực tế. Qua phần tổng kết giữa các thành viên, tôi hiểu mục tiêu của dự án và mối liên hệ với những nội dung đã học trước đó. Thời gian thực hành khá ngắn; phần thi giữa các nhóm ở cuối buổi rất sôi nổi, nhưng tôi vẫn cần củng cố thêm kiến thức. Để tiếp tục học quản trị dữ liệu, tôi sẽ đọc và phân tích thêm các tình huống thực tế.
+
 ### @ten-github
 
 - Việc đã làm:
