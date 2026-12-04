@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | LETHESHIYING | LÊ THẾ ANH | 2A202603983 | Phụ trách phần B: cùng nhóm thống nhất ma trận truy cập; dùng Codex hỗ trợ xây dựng ma trận, chạy kiểm tra 10 yêu cầu và ghi kết quả vào báo cáo. |
 | 2 | | | | |
 | 3 | @bngcVu | Bùi Ngọc Vũ | 2A202603463 | Người C · Lab 5 Chặng 1–2: viết bộ nhận diện `ngay-05/nhan-dien.json` (SDT, CCCD, BIEN_SO, STK, THE, thêm HO_TEN, DIA_CHI), chính sách che `ngay-05/chinh-sach-che.json`, xuất `ket-qua/chat_kiem_da_che.csv`; bàn giao metrics và lý do cho D |
 | 4 | | | | |
@@ -29,6 +29,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @LETHESHIYING
+
+- Việc đã làm: Phụ trách phần B; cùng nhóm duyệt ma trận truy cập, sử dụng Codex hỗ trợ điền ma trận, chạy script trên 10 yêu cầu và ghi kết quả vào Chặng 3 của `ngay-05/lab-5.md`.
+- Điều học được: Chờ thành viên tự bổ sung.
 
 ### @ten-github
 
