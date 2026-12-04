@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 1 Điều 3 (họ, chữ đệm và tên khai sinh)",Giám đốc vận hành
+hanh_khach,so_dien_thoai,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 7 Điều 3 (số điện thoại)",Giám đốc vận hành
+hanh_khach,email,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 4 và khoản 11 Điều 3 (địa chỉ liên hệ và thông tin gắn liền với cá nhân cụ thể; chờ Pháp chế xác nhận khoản áp dụng chính cho email)",Giám đốc vận hành
+hanh_khach,ngay_sinh,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 2 Điều 3 (ngày, tháng, năm sinh)",Giám đốc vận hành
+hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 11 Điều 3 (trạng thái đồng ý gắn với hành khách cụ thể, liên quan Điều 9 Luật 91/2025/QH15); xếp NOI_BO vì chỉ là cờ true/false rủi ro lộ lọt thấp khi tách định danh (chờ Pháp chế xác nhận)",Giám đốc vận hành
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm h khoản 1 Điều 4 (vị trí của cá nhân được xác định qua dịch vụ định vị)",Giám đốc vận hành
+chuyen_di,lich_su_chuyen,MAT,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm l khoản 1 Điều 4 (dữ liệu theo dõi hành vi sử dụng dịch vụ trên không gian mạng); xếp MAT vì cột chỉ chứa danh sách mã chuyến đã tách tọa độ/định danh trực tiếp (giả danh) và phục vụ nối phân tích dạng token (chờ Pháp chế xác nhận thuộc điểm l khoản 1 Điều 4 hay khoản 11 Điều 3)",Giám đốc vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,khong,"Không phải dữ liệu cá nhân theo Điều 3-4 Nghị định 356/2025/NĐ-CP khi xét độc lập là giá trị cước giao dịch; xếp NOI_BO vì là dữ liệu vận hành/định giá nội bộ",Giám đốc vận hành
+thanh_toan,so_the_token,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm k khoản 1 Điều 4 (thông tin thẻ ngân hàng tại tổ chức cung ứng dịch vụ trung gian thanh toán, ở dạng mã thay thế/giả danh do cổng thanh toán cấp); xếp HAN_CHE vì có rủi ro liên kết cá nhân và kích hoạt thanh toán nếu lộ kèm quyền gọi cổng (chờ Pháp chế xác nhận phạm vi áp dụng với token cổng thanh toán)",Giám đốc tài chính
+thanh_toan,so_the_4_so_cuoi,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 11 Điều 3 (4 số cuối thẻ gắn với giao dịch của cá nhân để đối chiếu, đã che phần số thẻ gốc nên không đủ giao dịch; chờ Pháp chế xác nhận có thuộc thông tin thẻ ngân hàng theo điểm k khoản 1 Điều 4 không)",Giám đốc tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 7 Điều 3 (số định danh cá nhân là DLCN cơ bản); xếp HAN_CHE cao hơn mức sàn pháp lý vì lộ 12 số căn cước gây rủi ro giả mạo danh tính lớn",Giám đốc vận hành
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm i khoản 1 Điều 4 (hình ảnh thẻ căn cước, thẻ căn cước công dân)",Giám đốc vận hành
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm đ khoản 1 Điều 4 (dữ liệu sinh trắc học dùng đối chiếu khuôn mặt khi đăng nhập, khác hình ảnh cá nhân thông thường tại khoản 6 Điều 3)",Giám đốc vận hành
+tai_xe,bien_so_xe,MAT,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 7 Điều 3 (số biển số xe); xếp MAT theo nguyên tắc chỉ nhóm cần biết vì danh sách biển số gắn với hồ sơ tài xế có rủi ro bị khai thác định danh ngoài phạm vi chuyến đi",Giám đốc vận hành
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm k khoản 1 Điều 4 (thông tin tài chính/tài khoản ngân hàng tại tổ chức tín dụng; chờ Pháp chế xác nhận phạm vi áp dụng đối với riêng số tài khoản nhận thu nhập không kèm lịch sử giao dịch)",Giám đốc vận hành
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm d khoản 1 Điều 4 (tình trạng sức khỏe)",Giám đốc vận hành
+tai_xe,diem_danh_gia,NOI_BO,co_ban,"Nghị định 356/2025/NĐ-CP, khoản 11 Điều 3 (thông tin đánh giá trung bình gắn liền với một tài xế cụ thể); xếp NOI_BO vì là chỉ số chất lượng nội bộ, rủi ro lộ lọt ở mức thấp",Giám đốc vận hành
+ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,"Nghị định 356/2025/NĐ-CP, điểm c và điểm k khoản 1 Điều 4 (nội dung chat thô tự do với tổng đài có thể chứa thông tin đời sống riêng tư, số thẻ ngân hàng, số tài khoản, số CCCD nên áp dụng mức bảo vệ cao nhất trước khi che)",Trưởng bộ phận Chăm sóc khách hàng
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,"Không phải dữ liệu cá nhân theo Điều 3-4 Nghị định 356/2025/NĐ-CP vì là số liệu tổng hợp theo kênh mỗi tuần không nhận diện cá nhân (khớp Catalog Ngày 3); xếp NOI_BO vì là số liệu kinh doanh nội bộ",Giám đốc tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,"Không phải dữ liệu cá nhân theo Điều 3-4 Nghị định 356/2025/NĐ-CP; xếp CONG_KHAI vì là bảng giá cước đã duyệt công bố trên website",Giám đốc vận hành
